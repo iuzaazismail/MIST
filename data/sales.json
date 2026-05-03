@@ -1,0 +1,70 @@
+{
+  "sales": [
+    {
+      "timestamp": "2025-08-14T18:15:34",
+      "items": [
+        {
+          "product_id": "P102",
+          "name": "Eggs (6)",
+          "unit_price": 25.0,
+          "quantity": 10
+        }
+      ],
+      "total": 250.0
+    },
+    {
+      "timestamp": "2025-08-15T14:38:40",
+      "items": [
+        {
+          "product_id": "P102",
+          "name": "Eggs (6)",
+          "unit_price": 25.0,
+          "quantity": 2
+        },
+        {
+          "product_id": "P100",
+          "name": "Milk 1L",
+          "unit_price": 18.5,
+          "quantity": 1
+        }
+      ],
+      "total": 68.5
+    },
+    {
+      "timestamp": "2025-08-18T20:09:05",
+      "items": [
+        {
+          "product_id": "P104",
+          "name": "banana",
+          "unit_price": 10.0,
+          "quantity": 5
+        },
+        {
+          "product_id": "P100",
+          "name": "Milk 1L",
+          "unit_price": 18.5,
+          "quantity": 2
+        }
+      ],
+      "total": 87.0
+    },
+    {
+      "timestamp": "2025-08-18T20:21:36",
+      "items": [
+        {
+          "product_id": "P105",
+          "name": "Apple",
+          "unit_price": 12.0,
+          "quantity": 4
+        },
+        {
+          "product_id": "P102",
+          "name": "Eggs (6)",
+          "unit_price": 25.0,
+          "quantity": 2
+        }
+      ],
+      "total": 98.0
+    }
+  ]
+}

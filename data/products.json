@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "product_id": "P100",
+      "name": "Milk 1L",
+      "price": 18.5,
+      "quantity": 9
+    },
+    {
+      "product_id": "P101",
+      "name": "Bread Loaf",
+      "price": 15.0,
+      "quantity": 20
+    },
+    {
+      "product_id": "P102",
+      "name": "Eggs (6)",
+      "price": 25.0,
+      "quantity": 10
+    },
+    {
+      "product_id": "P200",
+      "name": "Sugar 1kg",
+      "price": 25.0,
+      "quantity": 30
+    },
+    {
+      "product_id": "P104",
+      "name": "banana",
+      "price": 10.0,
+      "quantity": 9
+    },
+    {
+      "product_id": "P105",
+      "name": "Apple",
+      "price": 12.0,
+      "quantity": 9
+    }
+  ]
+}

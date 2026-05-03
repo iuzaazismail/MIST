@@ -1,0 +1,6 @@
+Inventory Report
+ID	Name	Price	Qty
+P100	Milk 1L	18.50	11
+P101	Bread Loaf	15.00	20
+P102	Eggs (6)	25.00	12
+P200	Sugar 1kg	25.00	30

@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "acf9387a45a81970930b07a2988a75417261252cb136504f2d2b09f7d3e19acc",
+      "role": "admin"
+    },
+    {
+      "username": "manager1",
+      "password_hash": "a0574a1b764de8df16886b881800c9d401a2418bca9eae437e82c87964036649",
+      "role": "manager"
+    },
+    {
+      "username": "cashier1",
+      "password_hash": "5a99e911afcd5aab09aa658b8ed88cf2cbd758837fd8a39e6db2aeb58e8d32c7",
+      "role": "cashier"
+    },
+    {
+      "username": "manager2",
+      "password_hash": "a0574a1b764de8df16886b881800c9d401a2418bca9eae437e82c87964036649",
+      "role": "manager"
+    }
+  ]
+}
